@@ -1,0 +1,440 @@
+{
+"_": "English lettering for the game's pictures. Read by tools/gfx/redraw.py, whose docstring explains the steps.",
+"6:37": [
+  {"erase": [8, 0, 108, 16]},
+  {"at": [9, 13], "text": "What shall I wear?", "style": "heading", "width": 122}
+],
+"6:65": [
+  {"erase": [8, 0, 82, 16]},
+  {"at": [9, 13], "text": "Who will it be?", "style": "heading", "width": 95}
+],
+"6:70": [
+  {"erase": [8, 0, 98, 16]},
+  {"at": [9, 13], "text": "Date Spots", "style": "heading", "width": 100}
+],
+"6:95": [
+  {"erase": [8, 0, 70, 16]},
+  {"at": [9, 13], "text": "Letter", "style": "heading", "width": 66}
+],
+"6:97": [
+  {"erase": [7, 0, 120, 16]},
+  {"at": [9, 13], "text": "How They See Me", "style": "heading", "width": 111}
+],
+"6:108": [
+  {"erase": [9, 0, 98, 16]},
+  {"at": [9, 13], "text": "Which club?", "style": "heading", "width": 110}
+],
+"6:120": [
+  {"erase": [8, 0, 114, 16]},
+  {"at": [9, 13], "text": "Your Date", "style": "heading", "width": 112}
+],
+"6:66": [
+  {"tile": 0, "text": "Orpheus"},
+  {"tile": 32, "text": "Eduard"},
+  {"tile": 64, "text": "Camus"},
+  {"tile": 96, "text": "Ludwig"},
+  {"tile": 128, "text": "Naoji"},
+  {"tile": 160, "text": "Wilhelmine"},
+  {"tile": 192, "text": "Marin"},
+  {"tile": 224, "text": "Augusta"},
+  {"tile": 256, "text": "Isaac"}
+],
+"6:98": [
+  {"tile": 0, "text": "Orpheus"},
+  {"tile": 32, "text": "Eduard"},
+  {"tile": 64, "text": "Camus"},
+  {"tile": 96, "text": "Ludwig"},
+  {"tile": 128, "text": "Naoji"},
+  {"tile": 160, "text": "Wilhelmine"},
+  {"tile": 192, "text": "Marin"},
+  {"tile": 224, "text": "Augusta"}
+],
+"6:121": [
+  {"tile": 0, "text": "Orpheus"},
+  {"tile": 32, "text": "Eduard"},
+  {"tile": 64, "text": "Camus"},
+  {"tile": 96, "text": "Ludwig"},
+  {"tile": 128, "text": "Naoji"},
+  {"tile": 160, "text": "Isaac"}
+],
+"6:71": [
+  {"frames": [[0, 32], [8, 64], [40, 32], [48, 64], [80, 64], [112, 64], [144, 32], [152, 32], [160, 32], [168, 32], [176, 64], [208, 64], [240, 64], [272, 64], [304, 64], [336, 64], [368, 64], [400, 32], [408, 64], [440, 32]]},
+  {"tile": 0, "size": [32, 16], "text": "Café", "style": "spot", "align": "left"},
+  {"tile": 8, "size": [64, 32], "text": "Theater", "style": "spot", "align": "left"},
+  {"tile": 40, "size": [32, 16], "text": "Park", "style": "spot", "align": "left"},
+  {"tile": 48, "size": [64, 32], "text": "Cinema", "style": "spot", "align": "left"},
+  {"tile": 80, "size": [64, 32], "text": "Library", "style": "spot", "align": "left"},
+  {"tile": 112, "size": [64, 32], "text": "Museum", "style": "spot", "align": "left"},
+  {"tile": 144, "size": [32, 16], "text": "Shops", "style": "spot", "align": "left"},
+  {"tile": 152, "size": [32, 16], "text": "Ruins", "style": "spot", "align": "left"},
+  {"tile": 160, "size": [32, 16], "text": "Lake", "style": "spot", "align": "left"},
+  {"tile": 168, "size": [32, 16], "text": "Forest", "style": "spot", "align": "left"},
+  {"tile": 176, "size": [64, 32], "text": "Rose Garden", "style": "spot", "align": "left"},
+  {"tile": 208, "size": [64, 32], "text": "Funfair", "style": "spot", "align": "left"},
+  {"tile": 240, "size": [64, 32], "text": "Ice Rink", "style": "spot", "align": "left"},
+  {"tile": 272, "size": [64, 32], "text": "Carnival", "style": "spot", "align": "left"},
+  {"tile": 304, "size": [64, 32], "text": "Illuminations", "style": "spot", "align": "left"},
+  {"tile": 336, "size": [64, 32], "text": "Tennis Court", "style": "spot", "align": "left"},
+  {"tile": 368, "size": [64, 32], "text": "Garden", "style": "spot", "align": "left"},
+  {"tile": 400, "size": [32, 16], "text": "Beach", "style": "spot", "align": "left"},
+  {"tile": 408, "size": [64, 32], "text": "Vineyard", "style": "spot", "align": "left"},
+  {"tile": 440, "size": [32, 16], "text": "Brook", "style": "spot", "align": "left"}
+],
+"6:109": [
+  {"tile": 0, "text": "Art"},
+  {"tile": 32, "text": "Riding"},
+  {"tile": 64, "text": "Gardening"},
+  {"tile": 96, "text": "Science"},
+  {"tile": 128, "text": "Literature"},
+  {"tile": 160, "text": "Handicrafts"},
+  {"tile": 192, "text": "Occult"}
+],
+"5:6": [
+  {"erase": [7, 15, 91, 80], "ink": 70},
+  {"at": [9, 28], "text": "New Game", "style": "menu", "width": 80},
+  {"at": [9, 45], "text": "Date for Two", "style": "menu", "width": 80},
+  {"at": [9, 61], "text": "Double Date", "style": "menu", "width": 76},
+  {"at": [9, 77], "text": "Continue", "style": "menu", "width": 80}
+],
+"5:7": [
+  {"tile": 136, "clear": [4, 4, 62, 28], "fill": 6, "style": "tag", "text": [{"text": "Start a new", "x": 4, "width": 56, "y": 14}, {"text": "story", "x": 4, "width": 56, "y": 24}]},
+  {"tile": 168, "clear": [4, 4, 62, 28], "fill": 6, "style": "tag", "text": [{"text": "Date a man", "x": 4, "width": 56, "y": 14}, {"text": "you've won", "x": 4, "width": 56, "y": 24}]},
+  {"tile": 200, "clear": [4, 4, 62, 28], "fill": 6, "style": "tag", "text": [{"text": "Link with", "x": 4, "width": 56, "y": 14}, {"text": "a friend", "x": 4, "width": 56, "y": 24}]},
+  {"tile": 232, "clear": [4, 4, 62, 28], "fill": 6, "style": "tag", "text": [{"text": "Load your", "x": 4, "width": 56, "y": 14}, {"text": "saved game", "x": 4, "width": 56, "y": 24}]},
+  {"tile": 72, "size": [64, 64], "cut": [5, 2, 88, 56]}
+],
+"6:1": [
+  {"erase": [8, 1, 200, 16]},
+  {"at": [9, 13], "text": "Choose a tarot card", "style": "heading", "width": 190},
+  {"erase": [43, 146, 68, 158], "letters": 1},
+  {"at": [45, 157], "text": "OK", "style": "help", "width": 24}
+],
+"6:2": [
+  {"erase": [8, 1, 224, 16]},
+  {"at": [9, 13], "text": "Your stats have been decided", "style": "heading", "width": 214}
+],
+"6:111": [
+  {"erase": [8, 2, 168, 16]},
+  {"at": [9, 13], "text": "What is your name?", "style": "heading", "width": 150},
+  {"erase": [21, 26, 47, 41]},
+  {"at": [21, 36], "text": "Name", "style": "nick", "width": 25},
+  {"erase": [132, 26, 158, 41]},
+  {"at": [130, 36], "text": "Nickname", "style": "nick", "width": 43},
+  {"erase": [201, 58, 231, 70], "flat": 1, "usual": [202, 230], "dark": 210, "solid": 1},
+  {"at": [200, 69], "text": "ABC", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [201, 90, 231, 102], "flat": 1, "usual": [202, 230], "dark": 210, "solid": 1},
+  {"at": [200, 101], "text": "abc", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [201, 146, 231, 158], "flat": 1, "usual": [202, 230], "dark": 210, "solid": 1},
+  {"at": [200, 157], "text": "OK", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [43, 147, 66, 158], "letters": 1},
+  {"at": [44, 157], "text": "Enter", "style": "help", "width": 28},
+  {"erase": [161, 147, 184, 158], "letters": 1},
+  {"at": [163, 157], "text": "OK", "style": "help", "width": 21}
+],
+"5:2": [
+  {"logo": "Meine Liebe", "at": [120, 112], "size": 37, "keep": 114, "plate": [64, 126, 198, 139]},
+  {"at": [70, 135], "text": "A Dream of Beauty", "style": "motto", "width": 102, "align": "center"}
+],
+"0:159": [
+  {"oval": [119.5, 43, 29, 37, 62, [20, 220]], "rows": 39},
+  {"at": [40, 74], "text": "September 22, 1935", "style": "card", "width": 160, "align": "center"},
+  {"at": [40, 87], "text": "Rosenstolz Academy", "style": "card", "width": 160, "align": "center"},
+  {"at": [40, 100], "text": "Entrance Ceremony", "style": "card", "width": 160, "align": "center"}
+],
+"0:140": [
+  {"erase": [1, 5, 106, 20]},
+  {"erase": [1, 20, 74, 35]},
+  {"erase": [1, 35, 170, 51]},
+  {"erase": [1, 64, 124, 82]},
+  {"at": [4, 18], "text": "I have graduated from Rosenstolz,", "style": "ending", "width": 232},
+  {"at": [4, 33], "text": "the academy whose name means", "style": "ending", "width": 232},
+  {"at": [4, 48], "text": "the Pride of the Rose.", "style": "ending", "width": 232},
+  {"at": [4, 77], "text": "And now, on to the future...", "style": "ending", "width": 232}
+],
+"6:112": [
+  {"tile": 0, "size": [32, 16], "text": "OK", "style": "label"}
+],
+"6:113": [
+  {"tile": 17, "size": [32, 16], "text": "ABC", "style": "label"},
+  {"tile": 25, "size": [32, 16], "text": "abc", "style": "label"},
+  {"tile": 265, "size": [64, 32], "clear": [0, 0, 64, 32]},
+  {"tile": 505, "size": [16, 16], "clear": [0, 0, 16, 16]},
+  {"tile": 33, "size": [64, 64], "clear": [0, 0, 64, 64], "style": "key", "text": [{"text": "A", "x": 0, "y": 12, "width": 16}, {"text": "B", "x": 16, "y": 12, "width": 16}, {"text": "C", "x": 32, "y": 12, "width": 16}, {"text": "D", "x": 48, "y": 12, "width": 16}, {"text": "F", "x": 0, "y": 28, "width": 16}, {"text": "G", "x": 16, "y": 28, "width": 16}, {"text": "H", "x": 32, "y": 28, "width": 16}, {"text": "I", "x": 48, "y": 28, "width": 16}, {"text": "K", "x": 0, "y": 44, "width": 16}, {"text": "L", "x": 16, "y": 44, "width": 16}, {"text": "M", "x": 32, "y": 44, "width": 16}, {"text": "N", "x": 48, "y": 44, "width": 16}, {"text": "P", "x": 0, "y": 60, "width": 16}, {"text": "Q", "x": 16, "y": 60, "width": 16}, {"text": "R", "x": 32, "y": 60, "width": 16}, {"text": "S", "x": 48, "y": 60, "width": 16}]},
+  {"tile": 97, "size": [32, 64], "clear": [0, 0, 16, 64], "style": "key", "text": [{"text": "E", "x": 0, "y": 12, "width": 16}, {"text": "J", "x": 0, "y": 28, "width": 16}, {"text": "O", "x": 0, "y": 44, "width": 16}, {"text": "T", "x": 0, "y": 60, "width": 16}]},
+  {"tile": 129, "size": [64, 32], "clear": [0, 0, 64, 32], "style": "key", "text": [{"text": "U", "x": 0, "y": 12, "width": 16}, {"text": "V", "x": 16, "y": 12, "width": 16}, {"text": "W", "x": 31, "y": 12, "width": 18}, {"text": "X", "x": 48, "y": 12, "width": 16}, {"text": "Z", "x": 0, "y": 28, "width": 16}, {"text": "_", "x": 16, "y": 28, "width": 16}, {"text": ".", "x": 32, "y": 28, "width": 16}, {"text": "!", "x": 48, "y": 28, "width": 16}]},
+  {"tile": 161, "size": [16, 32], "clear": [0, 0, 16, 32], "style": "key", "text": [{"text": "Y", "x": 0, "y": 12, "width": 16}, {"text": "?", "x": 0, "y": 28, "width": 16}]},
+  {"tile": 297, "size": [64, 64], "clear": [0, 0, 64, 64], "style": "key", "text": [{"text": "a", "x": 0, "y": 12, "width": 16}, {"text": "b", "x": 16, "y": 12, "width": 16}, {"text": "c", "x": 32, "y": 12, "width": 16}, {"text": "d", "x": 48, "y": 12, "width": 16}, {"text": "f", "x": 0, "y": 28, "width": 16}, {"text": "g", "x": 16, "y": 28, "width": 16}, {"text": "h", "x": 32, "y": 28, "width": 16}, {"text": "i", "x": 48, "y": 28, "width": 16}, {"text": "k", "x": 0, "y": 44, "width": 16}, {"text": "l", "x": 16, "y": 44, "width": 16}, {"text": "m", "x": 32, "y": 44, "width": 16}, {"text": "n", "x": 48, "y": 44, "width": 16}, {"text": "p", "x": 0, "y": 60, "width": 16}, {"text": "q", "x": 16, "y": 60, "width": 16}, {"text": "r", "x": 32, "y": 60, "width": 16}, {"text": "s", "x": 48, "y": 60, "width": 16}]},
+  {"tile": 361, "size": [32, 64], "clear": [0, 0, 16, 64], "style": "key", "text": [{"text": "e", "x": 0, "y": 12, "width": 16}, {"text": "j", "x": 0, "y": 28, "width": 16}, {"text": "o", "x": 0, "y": 44, "width": 16}, {"text": "t", "x": 0, "y": 60, "width": 16}]},
+  {"tile": 393, "size": [64, 32], "clear": [0, 0, 64, 32], "style": "key", "text": [{"text": "u", "x": 0, "y": 12, "width": 16}, {"text": "v", "x": 16, "y": 12, "width": 16}, {"text": "w", "x": 32, "y": 12, "width": 16}, {"text": "x", "x": 48, "y": 12, "width": 16}, {"text": "z", "x": 0, "y": 28, "width": 16}, {"text": "_", "x": 16, "y": 28, "width": 16}, {"text": ".", "x": 32, "y": 28, "width": 16}, {"text": "!", "x": 48, "y": 28, "width": 16}]},
+  {"tile": 425, "size": [16, 32], "clear": [0, 0, 16, 32], "style": "key", "text": [{"text": "y", "x": 0, "y": 12, "width": 16}, {"text": "?", "x": 0, "y": 28, "width": 16}]},
+  {"tile": 169, "size": [64, 64], "clear": [0, 0, 64, 64], "style": "digit", "text": [{"text": "1", "x": 0, "y": 12, "width": 16}, {"text": "2", "x": 16, "y": 12, "width": 16}, {"text": "3", "x": 32, "y": 12, "width": 16}, {"text": "4", "x": 48, "y": 12, "width": 16}, {"text": "6", "x": 0, "y": 28, "width": 16}, {"text": "7", "x": 16, "y": 28, "width": 16}, {"text": "8", "x": 32, "y": 28, "width": 16}, {"text": "9", "x": 48, "y": 28, "width": 16}, {"text": "-", "x": 0, "y": 44, "width": 16}, {"text": "'", "x": 16, "y": 44, "width": 16}]},
+  {"tile": 433, "size": [64, 64], "clear": [0, 0, 64, 64], "style": "digit", "text": [{"text": "1", "x": 0, "y": 12, "width": 16}, {"text": "2", "x": 16, "y": 12, "width": 16}, {"text": "3", "x": 32, "y": 12, "width": 16}, {"text": "4", "x": 48, "y": 12, "width": 16}, {"text": "6", "x": 0, "y": 28, "width": 16}, {"text": "7", "x": 16, "y": 28, "width": 16}, {"text": "8", "x": 32, "y": 28, "width": 16}, {"text": "9", "x": 48, "y": 28, "width": 16}, {"text": "-", "x": 0, "y": 44, "width": 16}, {"text": "'", "x": 16, "y": 44, "width": 16}]},
+  {"tile": 233, "size": [32, 64], "clear": [0, 0, 16, 64], "style": "digit", "text": [{"text": "5", "x": 0, "y": 12, "width": 16}, {"text": "0", "x": 0, "y": 28, "width": 16}]},
+  {"tile": 497, "size": [16, 32], "clear": [0, 0, 16, 32], "style": "digit", "text": [{"text": "5", "x": 0, "y": 12, "width": 16}, {"text": "0", "x": 0, "y": 28, "width": 16}]},
+  {"tile": 509, "size": [32, 16], "text": "abc", "style": "help", "align": "left", "x": 1, "y": 13},
+  {"tile": 517, "size": [32, 16], "text": "ABC", "style": "help", "align": "left", "x": 1, "y": 13, "width": 25}
+],
+"6:114": [
+  {"erase": [25, 68, 56, 80], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [25, 77], "text": "Aries", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [57, 68, 88, 80], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [57, 77], "text": "Taurus", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [89, 68, 120, 80], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [89, 77], "text": "Gemini", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [121, 68, 152, 80], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [120, 77], "text": "Cancer", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [25, 100, 56, 112], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [25, 109], "text": "Libra", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [57, 100, 88, 112], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [56, 109], "text": "Scorpio", "style": "small10", "width": 32, "align": "center"},
+  {"erase": [89, 100, 120, 112], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [89, 109], "text": "Sagitt.", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [121, 100, 152, 112], "flat": 1, "usual": [25, 153], "dark": 200},
+  {"at": [121, 109], "text": "Capric.", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [128, 147, 144, 158], "letters": 1}
+],
+"6:115": [
+  {"erase": [8, 2, 200, 16]},
+  {"at": [9, 13], "text": "Your star sign and blood type?", "style": "heading", "width": 190},
+  {"erase": [21, 27, 48, 41]},
+  {"at": [22, 37], "text": "Sign", "style": "label", "width": 30},
+  {"erase": [132, 27, 168, 41]},
+  {"at": [133, 37], "text": "Blood", "style": "label", "width": 40},
+  {"erase": [153, 68, 184, 80], "flat": 1, "usual": [153, 216], "dark": 200},
+  {"at": [153, 77], "text": "Leo", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [185, 68, 216, 80], "flat": 1, "usual": [153, 216], "dark": 200},
+  {"at": [185, 77], "text": "Virgo", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [153, 100, 184, 112], "flat": 1, "usual": [153, 216], "dark": 200},
+  {"at": [153, 109], "text": "Aquar.", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [185, 100, 216, 112], "flat": 1, "usual": [153, 216], "dark": 200},
+  {"at": [184, 109], "text": "Pisces", "style": "small10", "width": 31, "align": "center"},
+  {"erase": [33, 122, 63, 134], "flat": 1, "usual": [34, 62], "dark": 210, "solid": 1},
+  {"at": [32, 133], "text": "A", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [81, 122, 111, 134], "flat": 1, "usual": [82, 110], "dark": 210, "solid": 1},
+  {"at": [80, 133], "text": "B", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [129, 122, 159, 134], "flat": 1, "usual": [130, 158], "dark": 210, "solid": 1},
+  {"at": [128, 133], "text": "O", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [177, 122, 207, 134], "flat": 1, "usual": [178, 206], "dark": 210, "solid": 1},
+  {"at": [176, 133], "text": "AB", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [201, 146, 231, 158], "flat": 1, "usual": [202, 230], "dark": 210, "solid": 1},
+  {"at": [200, 157], "text": "OK", "style": "grey", "width": 32, "align": "center"},
+  {"erase": [43, 147, 66, 158], "letters": 1},
+  {"at": [45, 157], "text": "OK", "style": "help", "width": 24},
+  {"erase": [89, 147, 144, 158], "letters": 1},
+  {"at": [91, 157], "text": "Cancel", "style": "help", "width": 36}
+],
+"6:116": [
+  {"tile": 96, "text": "Aries", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 128, "text": "Taurus", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 160, "text": "Gemini", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 192, "text": "Cancer", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 224, "text": "Leo", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 256, "text": "Virgo", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 288, "text": "Libra", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 320, "text": "Scorpio", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 352, "text": "Sagitt.", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 384, "text": "Capric.", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 416, "text": "Aquarius", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 448, "text": "Pisces", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 480, "size": [32, 16], "text": "A", "style": "label"},
+  {"tile": 488, "size": [32, 16], "text": "B", "style": "label"},
+  {"tile": 496, "size": [32, 16], "text": "O", "style": "label"},
+  {"tile": 504, "size": [32, 16], "text": "AB", "style": "label"},
+  {"tile": 512, "text": "Aries", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 544, "text": "Taurus", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 576, "text": "Gemini", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 608, "text": "Cancer", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 640, "text": "Leo", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 672, "text": "Virgo", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 704, "text": "Libra", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 736, "text": "Scorpio", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 768, "text": "Sagitt.", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 800, "text": "Capric.", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 832, "text": "Aquarius", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 864, "text": "Pisces", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 896, "size": [32, 16], "text": "A", "style": "label"},
+  {"tile": 904, "size": [32, 16], "text": "B", "style": "label"},
+  {"tile": 912, "size": [32, 16], "text": "O", "style": "label"},
+  {"tile": 920, "size": [32, 16], "text": "AB", "style": "label"}
+],
+"6:117": [
+  {"tile": 0, "text": "Aries", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 32, "text": "Taurus", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 64, "text": "Gemini", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 96, "text": "Cancer", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 128, "text": "Leo", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 160, "text": "Virgo", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 192, "text": "Libra", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 224, "text": "Scorpio", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 256, "text": "Sagitt.", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 288, "text": "Capric.", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 320, "text": "Aquarius", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 352, "text": "Pisces", "style": "value", "align": "left", "x": 1, "width": 45},
+  {"tile": 384, "size": [32, 16], "text": "A", "style": "label"},
+  {"tile": 392, "size": [32, 16], "text": "B", "style": "label"},
+  {"tile": 400, "size": [32, 16], "text": "O", "style": "label"},
+  {"tile": 408, "size": [32, 16], "text": "AB", "style": "label"}
+],
+"6:118": [
+  {"erase": [9, 1, 137, 16]},
+  {"at": [10, 11], "text": "Is this right?", "style": "heading", "width": 120},
+  {"erase": [43, 147, 66, 158], "letters": 1},
+  {"at": [45, 157], "text": "OK", "style": "help", "width": 24},
+  {"erase": [89, 147, 140, 158], "letters": 1},
+  {"at": [91, 157], "text": "Cancel", "style": "help", "width": 40}
+],
+"6:119": [
+  {"erase": [77, 26, 102, 41]},
+  {"at": [77, 37], "text": "Name", "style": "label", "width": 32},
+  {"erase": [76, 57, 102, 73]},
+  {"at": [76, 69], "text": "Nickname", "style": "nick", "width": 43},
+  {"erase": [77, 89, 102, 105]},
+  {"at": [78, 101], "text": "Sign", "style": "label", "width": 31},
+  {"erase": [77, 121, 114, 137]},
+  {"at": [78, 133], "text": "Blood", "style": "label", "width": 38},
+  {"erase": [201, 146, 231, 158], "flat": 1, "usual": [202, 230], "dark": 210, "solid": 1},
+  {"at": [200, 157], "text": "OK", "style": "grey", "width": 32, "align": "center"}
+],
+"6:99": [
+  {"erase": [6, 0, 38, 16]},
+  {"at": [7, 13], "text": "Profile", "style": "heading", "width": 60},
+  {"erase": [81, 0, 128, 15]},
+  {"at": [82, 12], "text": "Birthday", "style": "label", "width": 53},
+  {"erase": [81, 16, 128, 31]},
+  {"at": [82, 28], "text": "Sign", "style": "label", "width": 53},
+  {"erase": [81, 32, 128, 47]},
+  {"at": [82, 44], "text": "Blood", "style": "label", "width": 53},
+  {"erase": [81, 48, 128, 63]},
+  {"at": [82, 60], "text": "Club", "style": "label", "width": 53},
+  {"erase": [81, 64, 128, 79]},
+  {"at": [82, 76], "text": "Notes", "style": "label", "width": 53}
+],
+"6:11": [
+  {"erase": [32, 1, 57, 16]},
+  {"at": [30, 13], "text": "Health", "style": "stat", "width": 32},
+  {"erase": [32, 17, 57, 32]},
+  {"at": [30, 29], "text": "Looks", "style": "stat", "width": 32},
+  {"erase": [32, 33, 57, 48]},
+  {"at": [30, 45], "text": "Stress", "style": "stat", "width": 32},
+  {"erase": [88, 1, 113, 16]},
+  {"at": [88, 13], "text": "Study", "style": "stat", "width": 29},
+  {"erase": [88, 17, 113, 32]},
+  {"at": [88, 29], "text": "Grace", "style": "stat", "width": 29},
+  {"erase": [136, 1, 161, 16]},
+  {"at": [136, 13], "text": "Art", "style": "stat", "width": 29},
+  {"erase": [136, 17, 161, 32]},
+  {"at": [136, 29], "text": "Home", "style": "stat", "width": 29},
+  {"erase": [184, 1, 209, 16]},
+  {"at": [184, 13], "text": "Sport", "style": "stat", "width": 29},
+  {"erase": [184, 17, 209, 32]},
+  {"at": [184, 29], "text": "Trivia", "style": "stat", "width": 29}
+],
+"6:12": [
+  {"tile": 124, "size": [8, 16], "text": "0", "style": "figure", "align": "left", "y": 13},
+  {"tile": 126, "size": [8, 16], "text": "1", "style": "figure", "align": "left", "y": 13},
+  {"tile": 128, "size": [8, 16], "text": "2", "style": "figure", "align": "left", "y": 13},
+  {"tile": 130, "size": [8, 16], "text": "3", "style": "figure", "align": "left", "y": 13},
+  {"tile": 132, "size": [8, 16], "text": "4", "style": "figure", "align": "left", "y": 13},
+  {"tile": 134, "size": [8, 16], "text": "5", "style": "figure", "align": "left", "y": 13},
+  {"tile": 136, "size": [8, 16], "text": "6", "style": "figure", "align": "left", "y": 13},
+  {"tile": 138, "size": [8, 16], "text": "7", "style": "figure", "align": "left", "y": 13},
+  {"tile": 140, "size": [8, 16], "text": "8", "style": "figure", "align": "left", "y": 13},
+  {"tile": 142, "size": [8, 16], "text": "9", "style": "figure", "align": "left", "y": 13},
+  {"tile": 164, "size": [32, 16], "text": "Sun", "style": "day", "align": "left", "width": 25, "bank": 5},
+  {"tile": 172, "size": [32, 16], "text": "Mon", "style": "day", "align": "left", "width": 25, "bank": 5},
+  {"tile": 180, "size": [32, 16], "text": "Tue", "style": "day", "align": "left", "width": 25, "bank": 5},
+  {"tile": 188, "size": [32, 16], "text": "Wed", "style": "day", "align": "left", "width": 25, "bank": 5},
+  {"tile": 196, "size": [32, 16], "text": "Thu", "style": "day", "align": "left", "width": 25, "bank": 5},
+  {"tile": 204, "size": [32, 16], "text": "Fri", "style": "day", "align": "left", "width": 25, "bank": 5},
+  {"tile": 212, "size": [32, 16], "text": "Sat", "style": "day", "align": "left", "width": 25, "bank": 5}
+],
+"3:0": [
+  {"erase": [62, 46, 206, 100], "flat": 1, "usual": [60, 206]},
+  {"at": [65, 61], "text": "Please check that", "style": "box", "width": 140},
+  {"at": [65, 77], "text": "the link cable is", "style": "box", "width": 140},
+  {"at": [65, 93], "text": "connected.", "style": "box", "width": 140},
+  {"erase": [145, 137, 232, 150], "flat": 1, "usual": [145, 232]},
+  {"at": [147, 148], "text": "Continue", "style": "box", "width": 84}
+],
+"3:1": [
+  {"erase": [62, 46, 206, 100], "flat": 1, "usual": [60, 206]},
+  {"at": [65, 61], "text": "Please wait for", "style": "box", "width": 140},
+  {"at": [65, 77], "text": "your friend to", "style": "box", "width": 140},
+  {"at": [65, 93], "text": "arrive...", "style": "box", "width": 140}
+],
+"3:2": [
+  {"erase": [62, 46, 206, 100], "flat": 1, "usual": [60, 206]},
+  {"at": [65, 61], "text": "He is on the", "style": "box", "width": 140},
+  {"at": [65, 77], "text": "phone. Please", "style": "box", "width": 140},
+  {"at": [65, 93], "text": "wait...", "style": "box", "width": 140}
+],
+"3:3": [
+  {"erase": [62, 46, 206, 100], "flat": 1, "usual": [60, 206]},
+  {"at": [65, 61], "text": "The connection", "style": "box", "width": 140},
+  {"at": [65, 77], "text": "failed.", "style": "box", "width": 140}
+],
+"5:9": [
+  {"wipe": [100, 80, 140, 100]},
+  {"at": [60, 95], "text": "Mie", "style": "credit", "width": 120, "align": "center", "clear": 1}
+],
+"5:10": [
+  {"wipe": [140, 42, 232, 62]},
+  {"at": [100, 57], "text": "Kazuki Nakanishi", "style": "credit", "width": 128, "align": "right", "clear": 1},
+  {"wipe": [110, 127, 232, 147]},
+  {"at": [100, 142], "text": "Takashi Sorimachi", "style": "credit", "width": 128, "align": "right", "clear": 1}
+],
+"5:11": [
+  {"wipe": [0, 28, 120, 47]},
+  {"at": [4, 42], "text": "Takahiro Toda", "style": "credit", "width": 130, "align": "left", "clear": 1},
+  {"wipe": [140, 85, 232, 160]},
+  {"at": [110, 99], "text": "Chihiro Yoda", "style": "credit", "width": 120, "align": "right", "clear": 1},
+  {"at": [110, 118], "text": "Tsukasa Yae", "style": "credit", "width": 120, "align": "right", "clear": 1},
+  {"at": [110, 137], "text": "Hiroyuki Imai", "style": "credit", "width": 120, "align": "right", "clear": 1},
+  {"at": [110, 156], "text": "Kentaro Nishimura", "style": "credit", "width": 120, "align": "right", "clear": 1}
+],
+"5:12": [
+  {"wipe": [140, 64, 232, 124]},
+  {"at": [100, 79], "text": "Kaori Takazoe", "style": "credit", "width": 129, "align": "right", "clear": 1},
+  {"at": [100, 99], "text": "Yayoi Senda", "style": "credit", "width": 129, "align": "right", "clear": 1},
+  {"at": [100, 119], "text": "Takayuki Nakamura", "style": "credit", "width": 129, "align": "right", "clear": 1}
+],
+"5:13": [
+  {"wipe": [0, 83, 100, 126]},
+  {"at": [9, 98], "text": "Motohiro Watanabe", "style": "credit", "width": 130, "align": "left", "clear": 1},
+  {"at": [9, 121], "text": "Kazuko Kawahara", "style": "credit", "width": 130, "align": "left", "clear": 1}
+],
+"5:14": [
+  {"wipe": [70, 46, 170, 66]},
+  {"at": [50, 61], "text": "Kaori Yuki", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"wipe": [50, 158, 192, 256]},
+  {"at": [50, 173], "text": "Kazue Oneda", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 193], "text": "Yasumi Agatsuma", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 213], "text": "Ayako Sugawara", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 233], "text": "Yoshiharu Shimojo", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 252], "text": "Studio Melfan", "style": "studio", "width": 140, "align": "center", "clear": 1}
+],
+"5:15": [
+  {"wipe": [50, 57, 192, 97]},
+  {"at": [50, 72], "text": "Yumiko Kawamura", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 92], "text": "Studio Melfan", "style": "studio", "width": 140, "align": "center", "clear": 1},
+  {"wipe": [50, 152, 192, 212]},
+  {"at": [50, 167], "text": "Miki Yoshino", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 187], "text": "Mami Kosuge", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 206], "text": "Studio Forma", "style": "studio", "width": 140, "align": "center", "clear": 1}
+],
+"5:16": [
+  {"wipe": [60, 11, 180, 30]},
+  {"at": [50, 25], "text": "Masami Kageyoshi", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"wipe": [60, 82, 180, 102]},
+  {"at": [50, 97], "text": "Yoko Hayashi", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"wipe": [50, 141, 192, 212]},
+  {"at": [50, 156], "text": "Yasuhiro Iwata", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 171], "text": "Studio Melfan", "style": "studio", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 191], "text": "Isamu Sakurai", "style": "credit", "width": 140, "align": "center", "clear": 1},
+  {"at": [50, 206], "text": "Studio Forma", "style": "studio", "width": 140, "align": "center", "clear": 1}
+],
+"5:17": [
+  {"wipe": [70, 53, 175, 72]},
+  {"at": [52, 68], "text": "Kimio Yamaguchi", "style": "credit", "width": 140, "align": "center", "clear": 1}
+]
+}
